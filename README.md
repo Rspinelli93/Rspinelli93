@@ -5,7 +5,7 @@
 ### 42 Lausanne · Systems programming · Full-stack web development
 
 <a href="https://github.com/Rspinelli93/42-Common-Core"><img src="https://img.shields.io/badge/42_Common_Core-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Common Core"></a>
-<a href="https://github.com/Rspinelli93/portfolio"><img src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://rspinelli.dev/"><img src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/spinellir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
